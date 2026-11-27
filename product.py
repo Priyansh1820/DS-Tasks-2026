@@ -60,10 +60,10 @@ while status:
             
     elif choice ==2:
         cart={}
-        
+
         for pr in stock:
             print(f"{pr}: {stock[pr]['price']}")
-        pr_selected = input("Please enter the product you want to purchase: ").strip().lower()
+        pr_selected = input("Please enter the product you want to purchase: ")
         
         if pr_selected not in stock:
             print("Product not found in stock!")
@@ -74,10 +74,8 @@ while status:
             if qty_selected > stock[pr_selected]["qty"]:
                 print("Quantity selected is more than the available quantity")
             else:
-                # 1. Deduct quantity from stock
                 stock[pr_selected]["qty"] -= qty_selected
 
-                # 2. Add product to cart (or update quantity if already in cart)
                 price_per_item = stock[pr_selected]["price"]
                 if pr_selected in cart:
                     cart[pr_selected]["qty"] += qty_selected
