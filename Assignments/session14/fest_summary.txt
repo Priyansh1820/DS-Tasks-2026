@@ -1,0 +1,4 @@
+Total amount collected :2600
+Total registeration per department
+{'CSE': 3, 'Mech': 3, 'Civil': 3, 'EC': 3}
+Prepared by Priyansh Patel
