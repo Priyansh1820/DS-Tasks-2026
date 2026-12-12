@@ -1,0 +1,9 @@
+Package            Version
+------------------ ----------
+certifi            2026.11.20
+charset-normalizer 3.5.3
+idna               3.22
+pip                21.2.3
+requests           2.34.2
+setuptools         57.4.0
+urllib3            2.8.0
