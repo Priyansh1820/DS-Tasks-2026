@@ -1,0 +1,28 @@
+{
+  "most_volatile_city": "Kolkata",
+  "most_volatile_pstdev": 43.03,
+  "overall_mean_avg_pm25": 56.99,
+  "cities_below_mean": [
+    "Ahmedabad",
+    "Surat",
+    "Vadodara",
+    "Rajkot",
+    "Mumbai",
+    "Pune",
+    "Bengaluru",
+    "Chennai"
+  ],
+  "readings_above_60": 58,
+  "city_pstdev": {
+    "Ahmedabad": 17.99,
+    "Surat": 8.24,
+    "Vadodara": 8.52,
+    "Rajkot": 15.9,
+    "Mumbai": 11.56,
+    "Delhi": 17.85,
+    "Pune": 9.8,
+    "Bengaluru": 2.03,
+    "Chennai": 1.64,
+    "Kolkata": 43.03
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "Gandhinagar": {
+    "date": "2026-12-27",
+    "temp_max_c": 23.6,
+    "rain_mm": 0.0
+  },
+  "Anand": {
+    "date": "2026-12-27",
+    "temp_max_c": 24.2,
+    "rain_mm": 0.0
+  },
+  "Mehsana": {
+    "date": "2026-12-27",
+    "temp_max_c": 23.0,
+    "rain_mm": 0.0
+  }
+}

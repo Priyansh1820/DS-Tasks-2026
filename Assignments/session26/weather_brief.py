@@ -1,5 +1,6 @@
 import csv
 import os
+
 import requests
 
 API_HOST = "https://api.open-meteo.com/v1/forecast"
