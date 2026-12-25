@@ -1,0 +1,27 @@
+[
+  {
+    "call_name": "api_key_header",
+    "status": 200,
+    "result": "Server echoed X-Api-Key=my_secret_api_key_123"
+  },
+  {
+    "call_name": "api_key_query",
+    "status": 200,
+    "result": "Server echoed query param api_key=my_secret_api_key_123"
+  },
+  {
+    "call_name": "bearer_token_valid",
+    "status": 200,
+    "result": "authenticated=True, token=test_token_123"
+  },
+  {
+    "call_name": "basic_auth",
+    "status": 200,
+    "result": "authenticated=True, user=student"
+  },
+  {
+    "call_name": "bearer_token_missing",
+    "status": 401,
+    "result": "Unauthorized: missing Bearer token"
+  }
+]
